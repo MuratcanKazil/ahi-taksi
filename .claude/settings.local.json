@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell($content = Get-Content \"c:\\\\Users\\\\Muratcan\\\\Desktop\\\\taksi\\\\index.html\" -Raw; Write-Host \"Dosya boyutu: $\\($content.Length\\) karakter\"; $lines = \\($content -split \"`n\"\\).Count; Write-Host \"Satır sayısı: $lines\"; if \\($content -match 'application/ld\\\\+json'\\) { Write-Host \"JSON-LD: VAR\" } else { Write-Host \"JSON-LD: YOK\" }; if \\($content -match 'maps.google.com'\\) { Write-Host \"Google Maps: VAR\" } else { Write-Host \"Google Maps: YOK\" }; if \\($content -match 'yorumlar'\\) { Write-Host \"Yorumlar bolumu: VAR\" } else { Write-Host \"Yorumlar bolumu: YOK\" }; if \\($content -match 'wa.me'\\) { Write-Host \"WhatsApp: VAR\" } else { Write-Host \"WhatsApp: YOK\" })"
+    ]
+  }
+}
